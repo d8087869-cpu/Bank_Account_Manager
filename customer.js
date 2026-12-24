@@ -1,12 +1,12 @@
-function createIdGenorator(){
+function createIdGenerator(){
     let nextId = 1;
     return function (){
-        const id =nextId;
+        const id = nextId;
         nextId++;
         return id;
     }
 }
-const getNextId = createIdGenorator();
+const getNextId = createIdGenerator();
 
 function createCustomer(fullName, accountType, balance){
     return {

@@ -22,7 +22,7 @@ function showCustomers(){
 }
 
 function findCustomer(id){
-    return customer.find(customer => customer.id === id);}
+    return customers.find(customer => customer.id === id);}
 
 
 function searchCustomer(searchValue){
@@ -34,5 +34,9 @@ function searchCustomer(searchValue){
     );
 }
 
-export {addCustomer, showCustomers, findCustomer, searchCustomer};
+function getCustomers(){
+    return customers;
+}
+
+export {addCustomer, showCustomers, findCustomer, searchCustomer, getCustomers};
 
